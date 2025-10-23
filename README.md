@@ -300,9 +300,3 @@ class RPGMain {
 | **Vetor**          | Estrutura que guarda vários valores         | `int[]`, `String[]`          |
 | **Loop**           | Repetição de código                         | `for`, `while`               |
 | **Ordenação**      | Coloca elementos em ordem                   | Bubble, Insertion, Selection |
-
----
-
-📎 **Dica final:**
-Este portfólio cobre todos os tópicos práticos e teóricos básicos de POO com Java.
-Ideal para revisão rápida antes da prova e para uso como referência no GitHub.
